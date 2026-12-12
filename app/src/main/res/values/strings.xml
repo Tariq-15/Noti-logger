@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Subah Catcher</string>
+    <string name="notification_listener_label">Subah Catcher Listener</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_applications">Applications</string>
+    <string name="nav_all_logs">All Logs</string>
+    <string name="nav_manage_senders">Manage Senders</string>
+    <string name="nav_settings">Settings</string>
+    <string name="live_capture_title">Live Capture</string>
+    <string name="permission_grant_title">Notification Access Required</string>
+    <string name="permission_grant_body">Grant Notification Access to allow Subah Catcher to monitor WhatsApp, Facebook Messenger, and Instagram notifications for your configured senders.</string>
+</resources>

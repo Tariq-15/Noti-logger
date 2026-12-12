@@ -1,0 +1,6 @@
+{
+  "name": "Subah Catcher",
+  "description": "Multi-platform notification monitor and structured message logger for WhatsApp, Facebook Messenger, and Instagram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
